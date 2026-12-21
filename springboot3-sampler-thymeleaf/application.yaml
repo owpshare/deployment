@@ -6,9 +6,9 @@ metadata:
 spec:  
   project: default  
   source:  
-    repoURL: https://github.com/owpshare/deployment/springboot3-sampler-thymeleaf.git
-    targetRevision: main  
-    path: ./
+    repoURL: https://github.com/owpshare/deployment
+    targetRevision: HEAD  
+    path: springboot3-sampler-thymeleaf
   destination:  
     server: https://kubernetes.default.svc  
     namespace: demo  
